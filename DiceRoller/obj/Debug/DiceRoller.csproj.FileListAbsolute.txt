@@ -1,0 +1,8 @@
+C:\Users\mgc72\Documents\DiceRoller\DiceRoller\bin\Debug\DiceRoller.exe.config
+C:\Users\mgc72\Documents\DiceRoller\DiceRoller\bin\Debug\DiceRoller.exe
+C:\Users\mgc72\Documents\DiceRoller\DiceRoller\bin\Debug\DiceRoller.pdb
+C:\Users\mgc72\Documents\DiceRoller\DiceRoller\obj\Debug\DiceRoller.csproj.AssemblyReference.cache
+C:\Users\mgc72\Documents\DiceRoller\DiceRoller\obj\Debug\DiceRoller.csproj.CoreCompileInputs.cache
+C:\Users\mgc72\Documents\DiceRoller\DiceRoller\obj\Debug\DiceRoller.exe
+C:\Users\mgc72\Documents\DiceRoller\DiceRoller\obj\Debug\DiceRoller.pdb
+C:\Users\mgc72\Documents\DiceRoller\DiceRoller\obj\Debug\DiceRoller.exe.config
